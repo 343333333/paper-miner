@@ -1559,6 +1559,46 @@
       "id": "chemrxiv:10.26434/chemrxiv.15012599/v1",
       "title": "Spherical Resolution for Fast and Rigorously Bounded Mixed-Precision Coulomb Integrals on GPUs",
       "sent_date": "2026-11-26"
+    },
+    {
+      "id": "chemrxiv:10.26434/chemrxiv.15012828/v1",
+      "title": "Benchmarking Machine-Learned Interatomic Potentials for Reactive Chemistry: Failure Modes in Nitromethane Decomposition",
+      "sent_date": "2026-11-28"
+    },
+    {
+      "id": "chemrxiv:10.26434/chemrxiv.15012880/v1",
+      "title": "Machine Learning Potentials from Fragment Molecular Orbital Calculations: Application to Peptides in Water",
+      "sent_date": "2026-11-28"
+    },
+    {
+      "id": "chemrxiv:10.26434/chemrxiv.15012906/v1",
+      "title": "Differentiable Coarse-Graining of Phase Equilibria: Learning a Crystallizable Water Model",
+      "sent_date": "2026-11-28"
+    },
+    {
+      "id": "chemrxiv:10.26434/chemrxiv.15012881/v1",
+      "title": "klasp: Performance-Portable Crystal Structure Prediction with Distributed Multipoles and Machine-Learned Interatomic Potentials",
+      "sent_date": "2026-11-28"
+    },
+    {
+      "id": "chemrxiv:10.26434/chemrxiv.15012813/v1",
+      "title": "An adaptive FP32/FP64 precision ladder for GPU-accelerated GFN2-xTB",
+      "sent_date": "2026-11-28"
+    },
+    {
+      "id": "chemrxiv:10.26434/chemrxiv.15012790/v1",
+      "title": "Machine Learning for Non Adiabatic Excited State Molecular Dynamics",
+      "sent_date": "2026-11-28"
+    },
+    {
+      "id": "chemrxiv:10.26434/chemrxiv.15012877/v1",
+      "title": "Simulating Silicon Surface Passivation in Water using ReaxFF Force Field and Fine-Tuned Machine Learning Models",
+      "sent_date": "2026-11-28"
+    },
+    {
+      "id": "chemrxiv:10.26434/chemrxiv.15012795/v1",
+      "title": "Two-stage slowdown of CO2 transport in UiO-66 directed by water placement at \u00b53-OH sites",
+      "sent_date": "2026-11-28"
     }
   ]
 }
