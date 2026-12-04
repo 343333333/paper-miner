@@ -1599,6 +1599,26 @@
       "id": "chemrxiv:10.26434/chemrxiv.15012795/v1",
       "title": "Two-stage slowdown of CO2 transport in UiO-66 directed by water placement at \u00b53-OH sites",
       "sent_date": "2026-11-28"
+    },
+    {
+      "id": "arxiv:2612.04288v1",
+      "title": "PENNe: Enabling Quantum-Mechanical Accuracy at Biomolecular Scale",
+      "sent_date": "2026-12-04"
+    },
+    {
+      "id": "chemrxiv:10.26434/chemrxiv.15013103/v1",
+      "title": "MENA-LAM: Minimal Edge Node Centric Architecture for Fast, Compact, Multi-LoT Atomistic Models",
+      "sent_date": "2026-12-04"
+    },
+    {
+      "id": "arxiv:2612.05566v1",
+      "title": "Fine-tuning universal machine-learning interatomic potentials for adsorption isotherms",
+      "sent_date": "2026-12-04"
+    },
+    {
+      "id": "arxiv:2612.04798v1",
+      "title": "The Promise and Challenges of Quantum Computing Potential Energy Surfaces",
+      "sent_date": "2026-12-04"
     }
   ]
 }
