@@ -1619,6 +1619,11 @@
       "id": "arxiv:2612.04798v1",
       "title": "The Promise and Challenges of Quantum Computing Potential Energy Surfaces",
       "sent_date": "2026-12-04"
+    },
+    {
+      "id": "chemrxiv:10.26434/chemrxiv.15013545/v1",
+      "title": "SURFF: A Simple, Universal and Robust Force Field",
+      "sent_date": "2026-12-11"
     }
   ]
 }
