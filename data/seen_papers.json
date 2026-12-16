@@ -1624,6 +1624,56 @@
       "id": "chemrxiv:10.26434/chemrxiv.15013545/v1",
       "title": "SURFF: A Simple, Universal and Robust Force Field",
       "sent_date": "2026-12-11"
+    },
+    {
+      "id": "arxiv:2612.21401v1",
+      "title": "CatHamIP: A Unified Machine Learning Interatomic Potential and Electronic Hamiltonian Model for Heterogeneous Catalysis",
+      "sent_date": "2026-12-16"
+    },
+    {
+      "id": "chemrxiv:10.26434/chemrxiv.15013911/v2",
+      "title": "Machine-learned Interacting Quantum Atoms: A transferable model for real-space atomic interactions",
+      "sent_date": "2026-12-16"
+    },
+    {
+      "id": "chemrxiv:10.26434/chemrxiv.15014013/v1",
+      "title": "Quantifying the Limits of Classical Induction in Ion\u2013Molecule Interactions",
+      "sent_date": "2026-12-16"
+    },
+    {
+      "id": "chemrxiv:10.26434/chemrxiv.15014024/v1",
+      "title": "Electronic Structure from Machine-Learned Energy Functionals",
+      "sent_date": "2026-12-16"
+    },
+    {
+      "id": "arxiv:2612.23659v1",
+      "title": "A compact physical representation for learning the Kohn-Sham potential",
+      "sent_date": "2026-12-16"
+    },
+    {
+      "id": "arxiv:2612.22080v1",
+      "title": "Scaling Electronic Structure Prediction via Chemistry-Aware Graph Parallelism",
+      "sent_date": "2026-12-16"
+    },
+    {
+      "id": "chemrxiv:10.26434/chemrxiv.15013887/v1",
+      "title": "Ytterbium-specific edits largely remove the Yb(III) bond-length excess that foundation potentials inherit from pseudopotential conventions",
+      "sent_date": "2026-12-16"
+    },
+    {
+      "id": "chemrxiv:10.26434/chemrxiv.15013895/v1",
+      "title": "Generative Molecular Dynamics for Liquids, Interfaces, and Non-Isothermal Processes",
+      "sent_date": "2026-12-16"
+    },
+    {
+      "id": "chemrxiv:10.26434/chemrxiv.15014020/v1",
+      "title": "PILAR: Potential-Informed Local Atomic Representations for Constant-Potential Machine- Learning Force Fields",
+      "sent_date": "2026-12-16"
+    },
+    {
+      "id": "chemrxiv:10.26434/chemrxiv.15013840/v1",
+      "title": "Expanding the Q-Chem universe: Multifaceted advances in structure theory and simulation for molecules and materials in Q-Chem 7",
+      "sent_date": "2026-12-16"
     }
   ]
 }
